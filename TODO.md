@@ -34,7 +34,7 @@
 | 2. Jeu de données de test | 4/ 6 |
 | 3. Saisie des tournées | 4/ 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
+| 5. Pannes et disponibilité | 5/ 5 |
 | 6. Salaire des livreurs | / 7 |
 | 7. Application web (Flight MVC) | / 7 |
 | 8. Finalisation | / 5 |

@@ -11,12 +11,8 @@
     <ul>
         <li><a href="tournees/create">Saisir une tournée</a></li>
         <li><a href="tournees">Tournées par jour</a></li>
-        <li><a href="benefices">Bénéfices</a></li>
-        <li><a href="rentables">Tournées les plus rentables</a></li>
         <li><a href="pannes/disponibilite">Motos disponibles et pannes</a></li>
         <li><a href="pannes/taux">Taux de pannes</a></li>
-        <li><a href="salaires">Salaires</a></li>
-        <li><a href="salaires/regles">Règles de salaire</a></li>
     </ul>
 </body>
 </html>
