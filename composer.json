@@ -1,0 +1,14 @@
+{
+    "name": "itu/livraison_moto",
+    "description": "Application web MVC de gestion de livraison a moto avec FlightPHP",
+    "type": "project",
+    "require": {
+        "flightphp/core": "^3.19"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\Controllers\\": "app/controllers/",
+            "App\\Models\\": "app/models/"
+        }
+    }
+}
