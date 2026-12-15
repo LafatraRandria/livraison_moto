@@ -13,6 +13,7 @@
         <li><a href="tournees">Tournées par jour</a></li>
         <li><a href="pannes/disponibilite">Motos disponibles et pannes</a></li>
         <li><a href="pannes/taux">Taux de pannes</a></li>
+        <li><a href="benefices">Benefice Journalier</a></li>
     </ul>
 </body>
 </html>

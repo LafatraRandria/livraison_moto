@@ -14,6 +14,7 @@ Flight::route('GET /', [AccueilController::class, 'index']);
 Flight::route('GET /tournees', [$tourneeCtrl, 'index']);
 Flight::route('GET /tournees/create', [$tourneeCtrl, 'createForm']);
 Flight::route('POST /tournees', [$tourneeCtrl, 'store']);
+Flight::route('GET /benefices', [$tourneeCtrl, 'benefices']);
 
 // Pannes & Disponibilite
 Flight::route('GET /pannes/disponibilite', [$panneCtrl, 'disponibilite']);

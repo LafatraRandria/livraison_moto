@@ -51,6 +51,7 @@
     <a href="tournees/create">Saisir Tournee</a>
     <a href="pannes/disponibilite">Motos Disponibles</a>
     <a href="pannes/taux">Taux Pannes</a>
+    <a href="benefices">Benefice Journalier</a>
     
 </nav>
 <h1><?= htmlspecialchars($title ?? '') ?></h1>

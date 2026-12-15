@@ -1,9 +1,11 @@
 USE livraison_moto;
 
 -- 1. Liste par jour des motos et du livreur (1.a km, 1.b recette, 1.c carburant)
-SELECT DATE(t.date_debut) AS jour, m.immatriculation, CONCAT(l.nom,' ',l.prenom) AS livreur,
-       SUM(tr.distance_km) AS km_effectues, SUM(t.montant_recette) AS montant_recette,
-       SUM(t.montant_carburant) AS montant_carburant
+SELECT DATE(t.date_debut) AS jour, 
+        m.immatriculation, 
+        CONCAT(l.nom,' ',l.prenom) AS livreur,
+        SUM(tr.distance_km) AS km_effectues, SUM(t.montant_recette) AS montant_recette,
+        SUM(t.montant_carburant) AS montant_carburant
 FROM tournee t
 JOIN moto m ON m.id = t.moto_id
 JOIN livreur l ON l.id = t.livreur_id
@@ -12,12 +14,14 @@ GROUP BY DATE(t.date_debut), m.id, l.id
 ORDER BY jour DESC, m.immatriculation;
 
 -- 2. Total bénéfice par moto
-SELECT m.immatriculation, COALESCE(SUM(t.montant_recette - t.montant_carburant),0) AS benefice
+SELECT m.immatriculation, 
+        COALESCE(SUM(t.montant_recette - t.montant_carburant),0) AS benefice
 FROM moto m LEFT JOIN tournee t ON t.moto_id = m.id
 GROUP BY m.id ORDER BY benefice DESC;
 
 -- 3. Total bénéfice par jour
-SELECT DATE(date_debut) AS jour, SUM(montant_recette - montant_carburant) AS benefice
+SELECT DATE(date_debut) AS jour, 
+    SUM(montant_recette - montant_carburant) AS benefice
 FROM tournee GROUP BY DATE(date_debut) ORDER BY jour DESC;
 
 -- 4. Tournées les plus rentables par jour

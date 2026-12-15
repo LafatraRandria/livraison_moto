@@ -29,9 +29,9 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | 4/ 8 |
-| 2. Jeu de données de test | 4/ 6 |
+| 0. Préparation | 6/ 6 |
+| 1. Conception de la base | 8/ 8 |
+| 2. Jeu de données de test | 6/ 6 |
 | 3. Saisie des tournées | 4/ 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | 5/ 5 |
@@ -84,21 +84,21 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 |---|---|---|---|---|
 | [x] | Formulaire de saisie : date et heure de début |Lafatra | Fait | |
 | [x] | Formulaire de saisie : date et heure de fin |Lafatra | Fait | |
-| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | Fait | |
-| [x] | Formulaire de saisie : montant du carburant | | Fait | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Lafatra | En cours | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) |Lafatra | Fait | |
+| [x] | Formulaire de saisie : montant du carburant |Lafatra | Fait | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début |Lafatra | Fait | |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| [x] | 1. Liste par jour des motos et du livreur correspondant | Lafatra | Fait | |
+| [x] | 1.a Colonne « kilomètres effectués » | Lafatra | Fait | |
+| [x] | 1.b Colonne « montant recette » | Lafatra | Fait | |
+| [x] | 1.c Colonne « montant carburant » | Lafatra | Fait | |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Lafatra | Fait | |
+| [x] | 3. Total du montant bénéfice par jour  | Lafatra | Fait | |
+| [ ] | 4. Tournées les plus rentables par jour  | Lafatra | Fait | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
