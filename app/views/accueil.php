@@ -14,6 +14,8 @@
         <li><a href="pannes/disponibilite">Motos disponibles et pannes</a></li>
         <li><a href="pannes/taux">Taux de pannes</a></li>
         <li><a href="benefices">Benefice Journalier</a></li>
+        <li><a href="salaires">Salaires Livreurs</a></li>
+        <li><a href="salaires/regles">Regles &amp; Versement Min</a></li>
     </ul>
 </body>
 </html>

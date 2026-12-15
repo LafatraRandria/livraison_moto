@@ -17,14 +17,17 @@
     </tbody>
 </table>
 
-<h2>Modifier les pourcentages de commission (sans alterer l'historique)</h2>
+<h2>Modifier les pourcentages de commission</h2>
 <form class="card" method="POST" action="salaires/regles">
     <label>Pourcentage si versement &gt;= minimum (%)</label>
     <input type="number" step="0.1" name="taux_haut" value="25" required>
+    <br>
     <label>Pourcentage si versement &lt; minimum (%)</label>
     <input type="number" step="0.1" name="taux_bas" value="8" required>
+    <br>
     <label>Date d'effet</label>
     <input type="date" name="date_effet" value="<?= date('Y-m-d') ?>" required>
+    <br>
     <button type="submit">Ajouter la nouvelle regle</button>
 </form>
 

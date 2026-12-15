@@ -52,6 +52,8 @@
     <a href="pannes/disponibilite">Motos Disponibles</a>
     <a href="pannes/taux">Taux Pannes</a>
     <a href="benefices">Benefice Journalier</a>
+    <a href="salaires">Salaires Livreurs</a>
+    <a href="salaires/regles">Regles &amp; Versement Min</a>
     
 </nav>
 <h1><?= htmlspecialchars($title ?? '') ?></h1>
